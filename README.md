@@ -57,3 +57,8 @@ Building fast, minimal software across systems tooling, edge services, and open-
 <img height="165" src="https://streak-stats.demolab.com?user=aplatogg&theme=tokyonight&hide_border=true" alt="streak" />
 
 </div>
+
+## Contact
+
+- Email: [aplato.gg@proton.me](mailto:aplato.gg@proton.me)
+- Based in Jakarta, Indonesia
