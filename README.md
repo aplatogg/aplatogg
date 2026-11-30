@@ -28,7 +28,7 @@ worth open-sourcing.
 | Project | Area | Merged PRs |
 | :--- | :--- | :--- |
 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | Go compiler & AVR hardware | [#6682](https://github.com/tinygo-org/tinygo/pull/6682) · [#6683](https://github.com/tinygo-org/tinygo/pull/6683) |
-| [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | Web & mobile app (TypeScript) | [#2279](https://github.com/usekaneo/kaneo/pull/2279) · [#2281](https://github.com/usekaneo/kaneo/pull/2281) |
+| [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | API, web & mobile (TypeScript) | [#2279](https://github.com/usekaneo/kaneo/pull/2279) · [#2280](https://github.com/usekaneo/kaneo/pull/2280) · [#2281](https://github.com/usekaneo/kaneo/pull/2281) |
 | [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | Next.js / i18n | [#5342](https://github.com/melgarafael/DeskcommCRM/pull/5342) |
 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | Content & data validation | [#34738](https://github.com/lingdojo/kana-dojo/pull/34738) |
 | [pulseaiclub/phi](https://github.com/pulseaiclub/phi) | Go coding agent | [#573](https://github.com/pulseaiclub/phi/pull/573) |
