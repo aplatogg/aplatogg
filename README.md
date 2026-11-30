@@ -1,27 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=platoism&fontSize=52&fontColor=e6edf3&fontAlignY=38" alt="platoism" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=platoism&fontSize=52&fontColor=e6edf3&fontAlignY=38" alt="platoism" />
 
-**Go · Rust · TypeScript · Cloudflare Workers · security tooling**
-
-[![Mail](https://img.shields.io/badge/aplato.gg%40proton.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:aplato.gg@proton.me)
-
-![visitors](https://komarev.com/ghpvc/?username=aplatogg&label=visitors&color=1f6feb&style=flat-square)
-
-<img src="https://skillicons.dev/icons?i=go,rust,py,ts,cloudflare,sqlite,linux,git&theme=dark" alt="stack" />
+**Systems & Tooling Engineer · Open-Source Contributor**
+<br />
+Go · Rust · TypeScript · Python · Cloudflare Workers
 
 <br />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aplatogg&show_icons=true&hide_title=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=aplatogg&theme=tokyonight&hide_border=true" alt="streak" />
+[![Mail](https://img.shields.io/badge/aplato.gg%40proton.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:aplato.gg@proton.me)
+![Location](https://img.shields.io/badge/Jakarta%2C%20ID-1f6feb?style=flat-square)
+![Visitors](https://komarev.com/ghpvc/?username=aplatogg&label=visitors&color=0d1117&style=flat-square)
+
+<br />
+
+<img src="https://skillicons.dev/icons?i=go,rust,ts,py,cloudflare,sqlite,linux,git&theme=dark" alt="stack" />
 
 </div>
 
-## What I build
+## Focus
 
-Small, fast tools — Go and Rust CLIs, Cloudflare Workers services, and security tooling.
-Most of what I ship is paid or private, so the public repos here are the parts that were
-worth open-sourcing.
+Building fast, minimal software across systems tooling, edge services, and open-source infrastructure:
+
+- **Systems & Embedded (Go / Rust)** — compiler internals, microcontroller peripherals (AVR/STM32), and lightweight Windows/Linux CLIs.
+- **Edge & Web Services (TypeScript / Cloudflare Workers)** — zero-dependency mail platforms, encrypted local-first apps, and API tooling on Workers, D1, and KV.
+- **Security & Licensing Tooling** — Ed25519 signature verification, hardware-bound offline licensing, and automated security hygiene.
 
 ## Open-source contributions
 
@@ -38,14 +41,19 @@ worth open-sourcing.
 
 ## Selected work
 
-| Repo | What it is |
-| :--- | :--- |
-| [inboxstealth](https://github.com/aplatogg/inboxstealth) | Zero-dependency multi-domain disposable email platform on Workers, D1 & KV: auto-OTP & magic-link extraction, custom WebAudio alerts, TOTP 2FA, and HMAC webhooks |
-| [tether-notes](https://github.com/aplatogg/tether-notes) | Local-first encrypted notes PWA with Supabase sync and a Tauri Windows desktop shell |
-| [Plato-Tempmail](https://github.com/aplatogg/Plato-Tempmail) | Self-hosted temporary mail on Workers + D1: role tiers, Web Push, strict CSP, Playwright-tested in two viewports |
-| [chess-assistant](https://github.com/aplatogg/chess-assistant) | Stockfish overlay that reads a live Chess.com board over CDP |
+| Repo | Stack | What it is |
+| :--- | :--- | :--- |
+| [inboxstealth](https://github.com/aplatogg/inboxstealth) | Workers · D1 · KV | Zero-dependency multi-domain disposable email platform with auto-OTP & magic-link extraction, WebAudio alerts, TOTP 2FA, and HMAC webhooks |
+| [tether-notes](https://github.com/aplatogg/tether-notes) | TypeScript · Tauri · Supabase | Local-first encrypted notes PWA & Windows desktop app with E2EE vaults and real-time sync |
+| [Plato-Tempmail](https://github.com/aplatogg/Plato-Tempmail) | TypeScript · Workers · D1 | Self-hosted temporary mail with role tiers, bot API, Web Push, strict CSP, and Playwright coverage |
+| [nfatools-steam](https://github.com/aplatogg/nfatools-steam) | Rust | Instant Windows Steam cached-login account switcher with no browser or password prompts |
+| [chess-assistant](https://github.com/aplatogg/chess-assistant) | Python · CDP | Real-time Stockfish overlay reading a live Chess.com board over Chrome DevTools Protocol |
 
-## Contact
+## Activity
 
-- Mail: [aplato.gg@proton.me](mailto:aplato.gg@proton.me)
-- Based in: Jakarta, Indonesia
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aplatogg&show_icons=true&hide_title=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=aplatogg&theme=tokyonight&hide_border=true" alt="streak" />
+
+</div>
