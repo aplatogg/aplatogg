@@ -46,7 +46,7 @@ Building fast, minimal software across systems tooling, edge services, and open-
 | [inboxstealth](https://github.com/aplatogg/inboxstealth) | Workers · D1 · KV | Zero-dependency multi-domain disposable email platform with auto-OTP & magic-link extraction, WebAudio alerts, TOTP 2FA, and HMAC webhooks |
 | [tether-notes](https://github.com/aplatogg/tether-notes) | TypeScript · Tauri · Supabase | Local-first encrypted notes PWA & Windows desktop app with E2EE vaults and real-time sync |
 | [Plato-Tempmail](https://github.com/aplatogg/Plato-Tempmail) | TypeScript · Workers · D1 | Self-hosted temporary mail with role tiers, bot API, Web Push, strict CSP, and Playwright coverage |
-| [nfatools-steam](https://github.com/aplatogg/nfatools-steam) | Rust | Instant Windows Steam cached-login account switcher with no browser or password prompts |
+| [Platocord](https://github.com/aplatogg/Platocord) | Rust · Tauri 2 · TypeScript | Lightweight Windows 11 YouTube Music desktop client built on WebView2 with native Discord Rich Presence and automatic tray memory trimming |
 | [chess-assistant](https://github.com/aplatogg/chess-assistant) | Python · CDP | Real-time Stockfish overlay reading a live Chess.com board over Chrome DevTools Protocol |
 
 ## Activity
