@@ -54,7 +54,7 @@ Building fast, minimal software across systems tooling, edge services, and open-
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aplatogg&show_icons=true&hide_title=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="stats" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=aplatogg&show_icons=true&hide_title=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="stats" />
 <img height="165" src="https://streak-stats.demolab.com?user=aplatogg&theme=tokyonight&hide_border=true" alt="streak" />
 
 </div>
