@@ -30,12 +30,12 @@ Building fast, minimal software across systems tooling, edge services, and open-
 
 | Project | Area | Merged PRs |
 | :--- | :--- | :--- |
-| [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | Go compiler, AVR & STM32 | [#6682](https://github.com/tinygo-org/tinygo/pull/6682) · [#6683](https://github.com/tinygo-org/tinygo/pull/6683) · [#6740](https://github.com/tinygo-org/tinygo/pull/6740) · [#6741](https://github.com/tinygo-org/tinygo/pull/6741) · [#6764](https://github.com/tinygo-org/tinygo/pull/6764) · [#6765](https://github.com/tinygo-org/tinygo/pull/6765) · [#6791](https://github.com/tinygo-org/tinygo/pull/6791) · [#6835](https://github.com/tinygo-org/tinygo/pull/6835) |
+| [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | Go compiler, AVR & STM32 | [#6682](https://github.com/tinygo-org/tinygo/pull/6682) · [#6683](https://github.com/tinygo-org/tinygo/pull/6683) · [#6740](https://github.com/tinygo-org/tinygo/pull/6740) · [#6741](https://github.com/tinygo-org/tinygo/pull/6741) · [#6764](https://github.com/tinygo-org/tinygo/pull/6764) · [#6765](https://github.com/tinygo-org/tinygo/pull/6765) · [#6773](https://github.com/tinygo-org/tinygo/pull/6773) · [#6791](https://github.com/tinygo-org/tinygo/pull/6791) · [#6835](https://github.com/tinygo-org/tinygo/pull/6835) |
 | [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | API, web & mobile (TypeScript) | [#2279](https://github.com/usekaneo/kaneo/pull/2279) · [#2280](https://github.com/usekaneo/kaneo/pull/2280) · [#2281](https://github.com/usekaneo/kaneo/pull/2281) |
 | [maximhq/bifrost](https://github.com/maximhq/bifrost) | Go / AI gateway & OAuth | [#10608](https://github.com/maximhq/bifrost/pull/10608) |
 | [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | Rust / SRE & dashboard | [#13420](https://github.com/mxsm/rocketmq-rust/pull/13420) · [#13421](https://github.com/mxsm/rocketmq-rust/pull/13421) · [#13422](https://github.com/mxsm/rocketmq-rust/pull/13422) · [#13449](https://github.com/mxsm/rocketmq-rust/pull/13449) · [#13450](https://github.com/mxsm/rocketmq-rust/pull/13450) · [#13484](https://github.com/mxsm/rocketmq-rust/pull/13484) · [#13485](https://github.com/mxsm/rocketmq-rust/pull/13485) · [#13486](https://github.com/mxsm/rocketmq-rust/pull/13486) |
 | [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | Next.js / i18n | [#5342](https://github.com/melgarafael/DeskcommCRM/pull/5342) |
-| [eugenioenko/ttt](https://github.com/eugenioenko/ttt) | Go terminal editor / plugins | [#1904](https://github.com/eugenioenko/ttt/pull/1904) · [#1905](https://github.com/eugenioenko/ttt/pull/1905) |
+| [eugenioenko/ttt](https://github.com/eugenioenko/ttt) | Go terminal editor / plugins | [#1904](https://github.com/eugenioenko/ttt/pull/1904) · [#1905](https://github.com/eugenioenko/ttt/pull/1905) · [#1976](https://github.com/eugenioenko/ttt/pull/1976) |
 | [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get) | Bash / Debian packaging CLI | [#2178](https://github.com/wimpysworld/deb-get/pull/2178) |
 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | Content & data validation | [#34738](https://github.com/lingdojo/kana-dojo/pull/34738) |
 | [pulseaiclub/phi](https://github.com/pulseaiclub/phi) | Go coding agent | [#566](https://github.com/pulseaiclub/phi/pull/566) · [#567](https://github.com/pulseaiclub/phi/pull/567) · [#568](https://github.com/pulseaiclub/phi/pull/568) · [#571](https://github.com/pulseaiclub/phi/pull/571) · [#572](https://github.com/pulseaiclub/phi/pull/572) · [#573](https://github.com/pulseaiclub/phi/pull/573) · [#574](https://github.com/pulseaiclub/phi/pull/574) |
@@ -43,6 +43,9 @@ Building fast, minimal software across systems tooling, edge services, and open-
 | [nilearn/nilearn](https://github.com/nilearn/nilearn) | Python / neuroimaging | [#6752](https://github.com/nilearn/nilearn/pull/6752) |
 | [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | MCP / Python | [#2053](https://github.com/doobidoo/mcp-memory-service/pull/2053) |
 | [selimfirat/pysad](https://github.com/selimfirat/pysad) · [reporters-db](https://github.com/freelawproject/reporters-db) | Python / data | [#805](https://github.com/selimfirat/pysad/pull/805) · [#293](https://github.com/freelawproject/reporters-db/pull/293) |
+| [floydspace/serverless-esbuild](https://github.com/floydspace/serverless-esbuild) | TypeScript / Serverless esbuild bundler | [#620](https://github.com/floydspace/serverless-esbuild/pull/620) |
+| [mloda-ai/mloda](https://github.com/mloda-ai/mloda) | Python / SQLite & Arrow data framework | [#3565](https://github.com/mloda-ai/mloda/pull/3565) |
+| [mexirica/aptui](https://github.com/mexirica/aptui) | Go / APT terminal UI | [#166](https://github.com/mexirica/aptui/pull/166) |
 
 ## Selected work
 
