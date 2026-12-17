@@ -9,6 +9,7 @@ Go · Rust · TypeScript · Python · Cloudflare Workers
 <br />
 
 [![Mail](https://img.shields.io/badge/aplato.gg%40proton.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:aplato.gg@proton.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jave-plato-b611ab457/)
 ![Location](https://img.shields.io/badge/Jakarta%2C%20ID-1f6feb?style=flat-square)
 ![Visitors](https://komarev.com/ghpvc/?username=aplatogg&label=visitors&color=0d1117&style=flat-square)
 
