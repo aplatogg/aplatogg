@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=platoism&fontSize=52&fontColor=e6edf3&fontAlignY=38" alt="platoism" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=Jave%20Plato&fontSize=52&fontColor=e6edf3&fontAlignY=38" alt="Jave Plato" />
 
 **Systems & Security Engineer**
 <br />
@@ -21,13 +21,13 @@ Go · Rust · TypeScript · Python · Cloudflare Workers
 
 ## Focus
 
-Engineering low-overhead, reliable software across systems tooling, security, and edge infrastructure:
+Independent Systems & Security Engineer based in Jakarta, building low-overhead, reliable software across systems tooling, applied cryptography, and edge infrastructure:
 
-- **Systems & Desktop Tooling (Go / Rust)** — deterministic CLIs, native Windows/Linux utilities, low-level runtime internals, and lightweight Tauri/WebView2 applications.
-- **Security & Cryptography** — SSRF & network boundary hardening, Ed25519 signature verification, hardware-bound offline licensing, and end-to-end encrypted vaults.
-- **Edge & Local-First Software (TypeScript / Workers / Python)** — zero-dependency serverless platforms on Cloudflare Workers, D1, and KV, real-time sync engines, and browser automation.
+- **Systems & Desktop Tooling (Go / Rust)** — deterministic CLIs, native Windows/Linux utilities, low-level runtime internals, and lightweight Tauri/WebView2 desktop applications.
+- **Security & Cryptography** — SSRF and network boundary hardening, Ed25519 signature verification, hardware-bound offline licensing, and end-to-end encrypted vaults.
+- **Edge & Local-First Software (TypeScript / Cloudflare Workers / Python)** — zero-dependency serverless platforms on Cloudflare Workers, D1, and KV, real-time sync engines, and browser automation.
 
-## Projects
+## Selected Projects
 
 | Repo | Stack | What it is |
 | :--- | :--- | :--- |
@@ -49,4 +49,5 @@ Engineering low-overhead, reliable software across systems tooling, security, an
 ## Contact
 
 - Email: [aplato.gg@proton.me](mailto:aplato.gg@proton.me)
+- LinkedIn: [Jave Plato](https://www.linkedin.com/in/jave-plato-b611ab457/)
 - Based in Jakarta, Indonesia
